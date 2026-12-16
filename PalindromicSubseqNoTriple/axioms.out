@@ -1,0 +1,10 @@
+'PalindromicSubseqNoTriple.sublist_cons_exists_drop' depends on axioms: [propext]
+'PalindromicSubseqNoTriple.lcs_table_cert' depends on axioms: [propext, Quot.sound]
+'PalindromicSubseqNoTriple.nt_sound' depends on axioms: [propext]
+'PalindromicSubseqNoTriple.cxR_eq' does not depend on any axioms
+'PalindromicSubseqNoTriple.w36_eq' does not depend on any axioms
+'PalindromicSubseqNoTriple.cx_common_sublist_le' depends on axioms: [propext, Quot.sound]
+'PalindromicSubseqNoTriple.w36_counterexample' depends on axioms: [propext, Quot.sound]
+'PalindromicSubseqNoTriple.exists_palindromic_sublist_w36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalindromicSubseqNoTriple.not_conjecture_nat' depends on axioms: [propext, Quot.sound]
+'PalindromicSubseqNoTriple.not_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]

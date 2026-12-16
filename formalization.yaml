@@ -1,0 +1,180 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "A 36-letter counterexample to a palindromic-subsequence conjecture of Müllner and Ryzhikov"
+  description: >-
+    Lean 4 + Mathlib formalization refuting Conjecture 15 of Müllner and
+    Ryzhikov (arXiv:1901.07502v1; also in LATA 2019), which states that every
+    binary word of length n without three consecutive equal letters has a
+    palindromic subsequence of length at least (3/4)(n - 2). The word
+    w36 = (110)^5 (100) (110) (100)^5 has length 36 and no three consecutive
+    equal letters, and its longest palindromic subsequence has length exactly
+    25, below (3/4)(36 - 2) = 25.5. The upper bound 25 is checked in the
+    kernel through a longest-common-subsequence table for w36 and its
+    reversal; an explicit palindromic subsequence of length 25 shows it is
+    attained. All 4 compared theorems have zero sorry, zero native_decide,
+    and standard axioms only.
+    https://mathdiscoveries.org/results/arxiv-1901-07502-palindromic-subseq-no-triple
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO", "cs.FL", "cs.DM"]
+  msc2020: ["68R15", "05A05"]
+
+sources:
+  - title: "A 36-letter counterexample to a palindromic-subsequence conjecture of Müllner and Ryzhikov"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/arxiv-1901-07502-palindromic-subseq-no-triple"
+    type: paper
+    location: "https://mathdiscoveries.org/results/arxiv-1901-07502-palindromic-subseq-no-triple"
+    relationship: formalizes
+    author_endorsement: participated
+    note: >-
+      Companion paper, result page, and claims ledger (lean/sources/claims.md).
+      All 4 compared theorems (3 main results and 1 equivalent corollary) are proved in Lean (4 of 4).
+      AI systems generated and checked this formalization. No human
+      mathematician has yet refereed the proof.
+  - title: "Palindromic Subsequences in Finite Words"
+    authors:
+      - "Clemens Müllner"
+      - "Andrew Ryzhikov"
+    id: "arXiv:1901.07502v1"
+    type: paper
+    location: "https://doi.org/10.1007/978-3-030-13435-8_34"
+    relationship: background
+    author_endorsement: not-contacted
+    note: >-
+      Poses the refuted statement as Conjecture 15 (Section 4, Linear Words;
+      source TeX read) and proves the lower bound (2/3)(n - 2) as
+      Proposition 14, which is not stated in this package. The paper reports
+      a computer check of the conjecture up to n = 30. Published in Language
+      and Automata Theory and Applications (LATA 2019), LNCS 11417,
+      pp. 460-468, doi:10.1007/978-3-030-13435-8_34, Zbl 1425.68334. That
+      proceedings version is paywalled and was not read, so its numbering of
+      the statement is not recorded here.
+  - title: "Long alternating paths exist"
+    authors:
+      - "Wolfgang Mulzer"
+      - "Pavel Valtr"
+    id: "arXiv:2003.13291"
+    type: paper
+    location: "https://arxiv.org/abs/2003.13291"
+    relationship: background
+    author_endorsement: not-contacted
+    note: >-
+      Related follow-up on palindromic subsequences of circular binary words;
+      it does not address the linear no-three-consecutive statement refuted
+      here. Cited for context only; not stated in Lean.
+  - title: "Upper bounds for the necklace folding problems"
+    authors:
+      - "Endre Csóka"
+      - "Zoltán L. Blázsik"
+      - "Zoltán Király"
+      - "Dániel Lenger"
+    id: "doi:10.1016/j.jctb.2022.05.012"
+    type: paper
+    location: "https://doi.org/10.1016/j.jctb.2022.05.012"
+    relationship: background
+    author_endorsement: not-contacted
+    note: >-
+      J. Combin. Theory Ser. B 157 (2022), 123-143 (full text read).
+      Disproves the circular-word conjecture of Müllner and Ryzhikov, stated
+      there as Conjecture 5 (mu_hom = 2/3), on palindromic linear
+      subsequences of binary circular words (necklaces), by showing
+      mu_hom <= 2 - sqrt(2). It does not address the linear
+      no-three-consecutive statement (Conjecture 15) refuted here. Cited for
+      context only; not stated in Lean.
+  - title: "Sequence A318916"
+    authors:
+      - "OEIS Foundation Inc."
+    id: "https://oeis.org/A318916"
+    type: other
+    location: "The On-Line Encyclopedia of Integer Sequences"
+    relationship: background
+    author_endorsement: not-contacted
+    note: >-
+      Minimum length of the longest palindromic subsequence over binary
+      circular words of length n. The entry reports that the circular-word
+      conjecture a(n) >= 3n/4 from a talk by Andrew Ryzhikov fails for
+      n = 2 and n = 62, with a 62-letter counterexample found by Antonio
+      Molina Lovett that contains eight consecutive 1s. It concerns circular
+      words and does not address the linear no-three-consecutive statement
+      refuted here. Cited for context only; not stated in Lean.
+
+related_formalizations: []
+
+status:
+  scope: >-
+    Proved in Lean 4 + Mathlib with standard axioms only (zero sorry in
+    Solution.lean and the PalindromicSubseqNoTriple library, zero
+    native_decide). Coverage by this package's Palomar comparison: all 4
+    compared theorems in Challenge.lean are proved in Solution.lean and
+    backed by PalindromicSubseqNoTriple/*.lean, with 10 standalone axiom
+    queries in PalindromicSubseqNoTriple/Verify.lean. The observed family
+    W_m for m <= 20 and the literature citations are outside Lean.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with cloud Lean 4 kernel checking (lake build, PalindromicSubseqNoTriple/Verify.lean), with independent Palomar Comparator verification running after submission; this entry records the Lean specification and proof authoring model, while raw prompt/session transcripts are omitted from this public archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine and cloud build VM"
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; automated AI systems carried out mathematical proof drafting and Lean 4 formalization, while mechanical proof checking was performed by the Lean 4 kernel and independent Palomar Comparator verification runs after submission."
+    - method: agent
+      models: []
+      framework: "AI systems (statement-fidelity audit)"
+      tool_setup: "Automated statement-fidelity back-translation and audit workflow run against the Lean 4 kernel fidelity packet and informal claim ledger; raw prompt/session transcripts are omitted from this public archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Automated AI systems rendered the Lean 4 kernel specification back into English and audited statement fidelity against the informal claims."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the repository without manually authoring or refereeing the proofs; automated AI systems handled proof drafting, Lean 4 formalization, and automated statement-fidelity auditing (recorded separately in the two methods entries above), while the Lean 4 kernel (lake build and PalindromicSubseqNoTriple/Verify.lean axiom checks) performed mechanical proof checking and independent Palomar Comparator verification runs after submission. Raw prompt/session logs are omitted from this public archive. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None on the 4 compared theorems. Conjecture states the bound over the rationals, so (3/4)(n - 2) is compared exactly with no natural-number truncation; not_conjecture_nat also refutes the cleared natural-number form 3(n - 2) <= 4|s| with n >= 2. The observed family W_m and the literature citations are outside Lean scope."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: >-
+    Exposes 4 compared theorem specifications in Challenge.lean (which
+    intentionally holds Palomar Comparator sorry placeholders) proved in
+    Solution.lean and the PalindromicSubseqNoTriple library (zero sorry, zero
+    native_decide, standard axioms only); comparator.json restricts all 4
+    compared theorems to the standard axioms, and Palomar submission and
+    Comparator verification of Solution.lean against Challenge.lean are
+    pending. An automated statement-fidelity assessment mapped the 4 formal
+    Lean theorem statements and 3 trusted definitions against their informal
+    statements; the pinned PalindromicSubseqNoTriple/fidelity.json records
+    the claim-mapping ledger backed by PalindromicSubseqNoTriple/Sanity.lean.
+    No human mathematician has yet refereed the proof.
+
+alignment:
+  namespace: "PalindromicSubseqNoTriple"
+  theorems:
+    - name: "not_conjecture"
+      informal: "Conjecture 15 of Müllner and Ryzhikov (arXiv:1901.07502v1) is false: some binary word of length n without three consecutive equal letters has no palindromic subsequence of length at least (3/4)(n - 2)."
+    - name: "not_conjecture_nat"
+      informal: "It is not true that every binary word w with |w| >= 2 and no three consecutive equal letters has a palindromic subsequence s with 3(|w| - 2) <= 4|s|."
+    - name: "w36_counterexample"
+      informal: "The word (110)^5 (100) (110) (100)^5 has length 36, no three consecutive equal letters, and every palindromic subsequence of it has length at most 25."
+    - name: "exists_palindromic_sublist_w36"
+      informal: "The word (110)^5 (100) (110) (100)^5 has a palindromic subsequence of length exactly 25."
+
+acknowledgements: "Built on Lean 4 and Mathlib."

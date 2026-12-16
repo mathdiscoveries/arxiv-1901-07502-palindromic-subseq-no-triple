@@ -1,0 +1,48 @@
+{
+  "upload_type": "software",
+  "title": "A 36-letter counterexample to a palindromic-subsequence conjecture of Müllner and Ryzhikov",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "description": "Standalone pure-kernel Lean 4 + Mathlib formalization refuting Conjecture 15 of Müllner and Ryzhikov (arXiv:1901.07502v1; also in LATA 2019): the binary word (110)^5 (100) (110) (100)^5 of length 36 has no three consecutive equal letters, and its longest palindromic subsequence has length exactly 25, below (3/4)(36 - 2) = 25.5. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "combinatorics on words",
+    "palindromic subsequences",
+    "counterexample",
+    "Palomar Registry"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/arxiv-1901-07502-palindromic-subseq-no-triple",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1901.07502v1",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/978-3-030-13435-8_34",
+      "relation": "references",
+      "resource_type": "publication-conferencepaper"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2003.13291",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.jctb.2022.05.012",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}

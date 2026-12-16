@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PalindromicSubseqNoTriple.not_conjecture",
+    "PalindromicSubseqNoTriple.not_conjecture_nat",
+    "PalindromicSubseqNoTriple.w36_counterexample",
+    "PalindromicSubseqNoTriple.exists_palindromic_sublist_w36"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

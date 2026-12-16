@@ -1,0 +1,65 @@
+{
+  "schema_version": 2,
+  "target": "PalindromicSubseqNoTriple",
+  "spec_module": "Challenge",
+  "sources_sha256": "9149e2f551f51a50b19c9468bed8985670d6f57fb64311860620a4d37305c3c3",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "discipline": "pure-math",
+  "open_problems": [],
+  "external_hypotheses": [],
+  "scope": {
+    "axiom_reports": 10,
+    "specification_definitions": 3,
+    "compared_theorems": 4,
+    "supporting": 6,
+    "note": "Challenge.lean states 4 compared theorems and 3 definitions. Verify.lean issues 10 standalone #print axioms queries: the 4 compared theorems and 6 supporting library lemmas. Proof bodies and kernel build receipts were not visible to this blind statement-fidelity seat."
+  },
+  "out_of_scope_note": "The W_m pattern is a computational observation for checked values with m <= 20 only. The family claim, the general 2/3 lower bound of Proposition 14 and the circular-word results of arXiv:2003.13291 are not stated in Lean.",
+  "claims": [
+    {
+      "claim_id": "not_conjecture",
+      "informal_statement": "The conjecture is false: there is a binary word with no three consecutive equal letters, of length `n`, all of whose palindromic subsequences have length less than `(3/4)(n - 2)`.",
+      "lean_theorem": "PalindromicSubseqNoTriple.not_conjecture",
+      "lean_statement_sha256": "e6869508ae729d859fd94892dd724ef09cf23674a07707d108b19b632028d677",
+      "fidelity": "exact",
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "not_conjecture_nat",
+      "informal_statement": "It is not the case that every binary word `w` of length at least `2` with no three consecutive equal letters has a palindromic subsequence `s` with `3(|w| - 2) <= 4|s|`.",
+      "lean_theorem": "PalindromicSubseqNoTriple.not_conjecture_nat",
+      "lean_statement_sha256": "abc5e69393232ad1214dd47ec7f7095148f4a483c7fbe65f1fad9bfd0fc16440",
+      "fidelity": "exact",
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "w36_counterexample",
+      "informal_statement": "The word `w36 = (110)^5 (100) (110) (100)^5` has length `36`, has no three consecutive equal letters, and every palindromic subsequence of it has length at most `25`. Since `(3/4)(36 - 2) = 25.5 > 25`, it refutes the conjecture.",
+      "lean_theorem": "PalindromicSubseqNoTriple.w36_counterexample",
+      "lean_statement_sha256": "345c3c7b684f55efd1bcb940456e10266685e6938c485a977e54ffc2d3f18bbe",
+      "fidelity": "exact",
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "exists_palindromic_sublist_w36",
+      "informal_statement": "The word `w36` has a palindromic subsequence of length exactly `25`, so its longest palindromic subsequence has length `25`.",
+      "lean_theorem": "PalindromicSubseqNoTriple.exists_palindromic_sublist_w36",
+      "lean_statement_sha256": "79e6198a17fc7839cae02ec11fbc56a98eb373b7a12e9ae3e7a9405f3e3b6728",
+      "fidelity": "exact",
+      "nonvacuous_witness": ""
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "PalindromicSubseqNoTriple.Conjecture",
+      "kind": "division_operator",
+      "justification": "The annotation (3 / 4 : ℚ) fixes exact rational division by the positive constant 4. The cast precedes subtraction, preserving negative thresholds at 0 and 1 and the half unit at 36."
+    },
+    {
+      "declaration": "PalindromicSubseqNoTriple.not_conjecture_nat",
+      "kind": "nat_truncating_sub",
+      "justification": "The premise 2 ≤ w.length guards the subtraction inside the negated universal. At 2 the difference is zero, and above 2 it is positive. Casting this difference to ℚ and clearing the positive denominator 4 is reversible on the entire guarded domain."
+    }
+  ]
+}

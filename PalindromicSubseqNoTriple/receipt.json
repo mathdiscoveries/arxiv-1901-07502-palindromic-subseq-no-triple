@@ -1,0 +1,535 @@
+{
+  "status": "PASS",
+  "verify_file": "PalindromicSubseqNoTriple/Verify.lean",
+  "print_axioms_statements": 10,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 26,
+      "kind": "division_operator",
+      "declaration": "PalindromicSubseqNoTriple.Conjecture",
+      "snippet": "(3 / 4 : ℚ) * ((w.length : ℚ) - 2) ≤ (s.length : ℚ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "nat_truncating_sub",
+      "declaration": "PalindromicSubseqNoTriple.not_conjecture_nat",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 4,
+    "exact_lean_claims": 4,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 4,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "PalindromicSubseqNoTriple",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "PalindromicSubseqNoTriple/Sanity.lean",
+  "source_files": 7,
+  "sources_sha256": "9149e2f551f51a50b19c9468bed8985670d6f57fb64311860620a4d37305c3c3",
+  "per_file_sha256": {
+    "PalindromicSubseqNoTriple.lean": "c564312297aa2920764a6e01bcf00c79a23fc9a3125f53119f3d92ca52e780d8",
+    "PalindromicSubseqNoTriple/Bound.lean": "5d9436dbc8f3b51b3c52632fe77c10942e25d12c17c7876d632d75108392b1c8",
+    "PalindromicSubseqNoTriple/Defs.lean": "f7bf5b15bf151dbf1c541d858dcf929c5c69dd058a1588c14a71e93ae2a8d05d",
+    "PalindromicSubseqNoTriple/LcsCert.lean": "42427674b352ddfebc2b57d8a6c7a48807b108fc5d08aa20de00921ae83c2817",
+    "PalindromicSubseqNoTriple/Main.lean": "d7a70b4465f77a37576ed4448e4a8a73b0e8f5be9d4f5c25cd20850592eeb975",
+    "PalindromicSubseqNoTriple/Sanity.lean": "90c45b645b2775f0c4f001a2edad4ebf48d3508e191207523bbef6a5520b4a6a",
+    "PalindromicSubseqNoTriple/Verify.lean": "6021972b42bcbc77e7d842c9ed6972772161bf1437d1935490f0654ebe63a47f"
+  },
+  "inputs_sha256": {
+    "PalindromicSubseqNoTriple/Verify.lean": "6021972b42bcbc77e7d842c9ed6972772161bf1437d1935490f0654ebe63a47f",
+    "PalindromicSubseqNoTriple.lean": "c564312297aa2920764a6e01bcf00c79a23fc9a3125f53119f3d92ca52e780d8",
+    "PalindromicSubseqNoTriple/Bound.lean": "5d9436dbc8f3b51b3c52632fe77c10942e25d12c17c7876d632d75108392b1c8",
+    "PalindromicSubseqNoTriple/Defs.lean": "f7bf5b15bf151dbf1c541d858dcf929c5c69dd058a1588c14a71e93ae2a8d05d",
+    "PalindromicSubseqNoTriple/LcsCert.lean": "42427674b352ddfebc2b57d8a6c7a48807b108fc5d08aa20de00921ae83c2817",
+    "PalindromicSubseqNoTriple/Main.lean": "d7a70b4465f77a37576ed4448e4a8a73b0e8f5be9d4f5c25cd20850592eeb975",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "6d854cbe0ade0b9bf2997bb603b8afda390646948bbf44d488de8aea70959212"
+  },
+  "per_file_code_signatures": {
+    "PalindromicSubseqNoTriple.lean": {
+      "code_sha256": "1cb7cc32e9b1ab04c11b63af0b2779d1f2969ccb168efaedb3754ea1bba16898",
+      "code_lines": 5,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromicSubseqNoTriple/Bound.lean": {
+      "code_sha256": "1de0b00b5755dcf16a51efc3a95abaa822d298d16be654cfbc330d30b62efa96",
+      "code_lines": 96,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromicSubseqNoTriple/Defs.lean": {
+      "code_sha256": "9030819eb34f7801ed747d823ed5c522e2c396405cc5d23b467de0aa25aaf06a",
+      "code_lines": 15,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromicSubseqNoTriple/LcsCert.lean": {
+      "code_sha256": "19f8423fd08496d197ee4211d28fef54e29030c03aaeca4475ff37053f3d0680",
+      "code_lines": 55,
+      "doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          3,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromicSubseqNoTriple/Main.lean": {
+      "code_sha256": "edfce82dc3e37263f66888aace610716f62219cae4e73b47b6378cfae5c4958d",
+      "code_lines": 15,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromicSubseqNoTriple/Sanity.lean": {
+      "code_sha256": "ca14ac26646f27b4db239c622a18606456a078decec747c18679e47b01785fa5",
+      "code_lines": 30,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromicSubseqNoTriple/Verify.lean": {
+      "code_sha256": "be9ae389daef927ed538f81824dfd5ed428ce805f2e38a3b0a38eaf21e7f5907",
+      "code_lines": 12,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "6d854cbe0ade0b9bf2997bb603b8afda390646948bbf44d488de8aea70959212",
+    "lakefile.toml": "cca6cad01719eda83b0612327a7ca6570c9f84e7735c00d2525aec17907566bd"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "PalindromicSubseqNoTriple.not_exists_palindromic_sublist_w36_26",
+      "PalindromicSubseqNoTriple.not_noThreeConsec_0111",
+      "PalindromicSubseqNoTriple.two_thirds_bound_w36",
+      "PalindromicSubseqNoTriple.not_noThreeConsec_000",
+      "PalindromicSubseqNoTriple.conjecture_threshold_w36",
+      "PalindromicSubseqNoTriple.noThreeConsec_110100",
+      "PalindromicSubseqNoTriple.noThreeConsec_nil",
+      "PalindromicSubseqNoTriple.w36_prefix",
+      "PalindromicSubseqNoTriple.noThreeConsec_w36",
+      "PalindromicSubseqNoTriple.w36_length"
+    ],
+    "nonvacuous_witnesses": 0,
+    "positive_tests": 7,
+    "negative_tests": 3,
+    "errors": []
+  },
+  "declarations_verified": 10,
+  "axioms_stdout_sha256": "cebda32c408b621db9b3ae6128ea874190b6c11eeae5e40e3b1c4e2f9b593f6e",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "PalindromicSubseqNoTriple.cxR_eq": "Eq PalindromicSubseqNoTriple.cxW.reverse PalindromicSubseqNoTriple.cxR",
+      "PalindromicSubseqNoTriple.w36_eq": "Eq PalindromicSubseqNoTriple.w36 PalindromicSubseqNoTriple.cxW",
+      "PalindromicSubseqNoTriple.sublist_cons_exists_drop": "∀ {c : Bool} {u l : List Bool},   (List.cons c u).Sublist l →     Exists fun k =>       And (instLTNat.lt k l.length)         (And (Eq (List.instGetElem?NatLtLength.getElem? l k) (Option.some c))           (u.Sublist (List.drop (instHAdd.hAdd k 1) l)))",
+      "PalindromicSubseqNoTriple.lcs_table_cert": "∀ (x y : List Bool) (T : Nat → Nat → Nat),   (∀ (i : Nat),       instLTNat.lt i x.length → ∀ (j : Nat), instLENat.le j y.length → instLENat.le (T (instHAdd.hAdd i 1) j) (T i j)) →     (∀ (i : Nat),         instLENat.le i x.length →           ∀ (j : Nat), instLTNat.lt j y.length → instLENat.le (T i (instHAdd.hAdd j 1)) (T i j)) →       (∀ (i : Nat),           instLTNat.lt i x.length →             ∀ (j : Nat),               instLTNat.lt j y.length →                 Eq (List.instGetElem?NatLtLength.getElem? x i) (List.instGetElem?NatLtLength.getElem? y j) →                   instLENat.le (instHAdd.hAdd (T (instHAdd.hAdd i 1) (instHAdd.hAdd j 1)) 1) (T i j)) →         ∀ (u : List Bool) (i j : Nat),           instLENat.le i x.length →             instLENat.le j y.length →               u.Sublist (List.drop i x) → u.Sublist (List.drop j y) → instLENat.le u.length (T i j)",
+      "PalindromicSubseqNoTriple.nt_sound": "∀ (w : List Bool), Eq (PalindromicSubseqNoTriple.nt w) Bool.true → PalindromicSubseqNoTriple.NoThreeConsec w",
+      "PalindromicSubseqNoTriple.cx_common_sublist_le": "∀ (u : List Bool),   u.Sublist PalindromicSubseqNoTriple.cxW → u.Sublist PalindromicSubseqNoTriple.cxR → instLENat.le u.length 25",
+      "PalindromicSubseqNoTriple.w36_counterexample": "And (Eq PalindromicSubseqNoTriple.w36.length 36)   (And (PalindromicSubseqNoTriple.NoThreeConsec PalindromicSubseqNoTriple.w36)     (∀ (s : List Bool), s.Sublist PalindromicSubseqNoTriple.w36 → Eq s.reverse s → instLENat.le s.length 25))",
+      "PalindromicSubseqNoTriple.exists_palindromic_sublist_w36": "Exists fun s => And (s.Sublist PalindromicSubseqNoTriple.w36) (And (Eq s.reverse s) (Eq s.length 25))",
+      "PalindromicSubseqNoTriple.not_conjecture_nat": "Not   (∀ (w : List Bool),     instLENat.le 2 w.length →       PalindromicSubseqNoTriple.NoThreeConsec w →         Exists fun s =>           And (s.Sublist w)             (And (Eq s.reverse s)               (instLENat.le (instHMul.hMul 3 (instHSub.hSub w.length 2)) (instHMul.hMul 4 s.length))))",
+      "PalindromicSubseqNoTriple.not_conjecture": "Not PalindromicSubseqNoTriple.Conjecture"
+    },
+    "verify_axiom_queries_count": 10,
+    "trusted_definition_surface": [
+      "PalindromicSubseqNoTriple.Conjecture (PalindromicSubseqNoTriple.Defs)",
+      "PalindromicSubseqNoTriple.NoThreeConsec (PalindromicSubseqNoTriple.Defs)",
+      "PalindromicSubseqNoTriple.NoThreeConsec._f (PalindromicSubseqNoTriple.Defs)",
+      "PalindromicSubseqNoTriple.NoThreeConsec._sparseCasesOn_1 (PalindromicSubseqNoTriple.Defs)",
+      "PalindromicSubseqNoTriple.NoThreeConsec.match_1 (PalindromicSubseqNoTriple.Defs)",
+      "PalindromicSubseqNoTriple.cxR (PalindromicSubseqNoTriple.Bound)",
+      "PalindromicSubseqNoTriple.cxW (PalindromicSubseqNoTriple.Bound)",
+      "PalindromicSubseqNoTriple.nt (PalindromicSubseqNoTriple.Bound)",
+      "PalindromicSubseqNoTriple.nt._f (PalindromicSubseqNoTriple.Bound)",
+      "PalindromicSubseqNoTriple.nt._sparseCasesOn_1 (PalindromicSubseqNoTriple.Bound)",
+      "PalindromicSubseqNoTriple.nt.match_1 (PalindromicSubseqNoTriple.Bound)",
+      "PalindromicSubseqNoTriple.w36 (PalindromicSubseqNoTriple.Defs)"
+    ],
+    "custom_definition_count": 12,
+    "spec_comparator_checked": 10,
+    "spec_comparator_theorems_checked": 4,
+    "spec_comparator_definitions_checked": 6,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "PalindromicSubseqNoTriple.not_conjecture": "¬PalindromicSubseqNoTriple.Conjecture",
+      "PalindromicSubseqNoTriple.not_conjecture_nat": "¬∀ (w : List Bool), 2 ≤ w.length → PalindromicSubseqNoTriple.NoThreeConsec w → ∃ (s : List Bool), s.Sublist w ∧ s.reverse = s ∧ 3 * (w.length - 2) ≤ 4 * s.length",
+      "PalindromicSubseqNoTriple.w36_counterexample": "PalindromicSubseqNoTriple.w36.length = 36 ∧ PalindromicSubseqNoTriple.NoThreeConsec PalindromicSubseqNoTriple.w36 ∧ ∀ (s : List Bool), s.Sublist PalindromicSubseqNoTriple.w36 → s.reverse = s → s.length ≤ 25",
+      "PalindromicSubseqNoTriple.exists_palindromic_sublist_w36": "∃ (s : List Bool), s.Sublist PalindromicSubseqNoTriple.w36 ∧ s.reverse = s ∧ s.length = 25"
+    },
+    "statement_sha256": {
+      "PalindromicSubseqNoTriple.not_conjecture": "e6869508ae729d859fd94892dd724ef09cf23674a07707d108b19b632028d677",
+      "PalindromicSubseqNoTriple.not_conjecture_nat": "abc5e69393232ad1214dd47ec7f7095148f4a483c7fbe65f1fad9bfd0fc16440",
+      "PalindromicSubseqNoTriple.w36_counterexample": "345c3c7b684f55efd1bcb940456e10266685e6938c485a977e54ffc2d3f18bbe",
+      "PalindromicSubseqNoTriple.exists_palindromic_sublist_w36": "79e6198a17fc7839cae02ec11fbc56a98eb373b7a12e9ae3e7a9405f3e3b6728"
+    },
+    "binders": {
+      "PalindromicSubseqNoTriple.not_conjecture": 0,
+      "PalindromicSubseqNoTriple.not_conjecture_nat": 0,
+      "PalindromicSubseqNoTriple.w36_counterexample": 0,
+      "PalindromicSubseqNoTriple.exists_palindromic_sublist_w36": 0
+    },
+    "witness_coverage": {
+      "PalindromicSubseqNoTriple.not_conjecture": "inapplicable",
+      "PalindromicSubseqNoTriple.not_conjecture_nat": "inapplicable",
+      "PalindromicSubseqNoTriple.w36_counterexample": "inapplicable",
+      "PalindromicSubseqNoTriple.exists_palindromic_sublist_w36": "inapplicable"
+    },
+    "nonvacuity": {
+      "PalindromicSubseqNoTriple.not_conjecture": "True",
+      "PalindromicSubseqNoTriple.not_conjecture_nat": "True",
+      "PalindromicSubseqNoTriple.w36_counterexample": "True",
+      "PalindromicSubseqNoTriple.exists_palindromic_sublist_w36": "True"
+    },
+    "witnesses": {
+      "PalindromicSubseqNoTriple.exists_palindromic_sublist_w36": [],
+      "PalindromicSubseqNoTriple.not_conjecture": [],
+      "PalindromicSubseqNoTriple.not_conjecture_nat": [],
+      "PalindromicSubseqNoTriple.w36_counterexample": []
+    },
+    "surface": [
+      "PalindromicSubseqNoTriple.Conjecture",
+      "PalindromicSubseqNoTriple.NoThreeConsec",
+      "PalindromicSubseqNoTriple.w36"
+    ],
+    "domain_model_surface": [
+      "PalindromicSubseqNoTriple.Conjecture",
+      "PalindromicSubseqNoTriple.NoThreeConsec",
+      "PalindromicSubseqNoTriple.w36"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PalindromicSubseqNoTriple.Conjecture",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PalindromicSubseqNoTriple.not_conjecture_nat",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromicSubseqNoTriple.w36"
+        ],
+        "name": "PalindromicSubseqNoTriple.not_exists_palindromic_sublist_w36_26",
+        "statement": "¬∃ (s : List Bool), s.Sublist PalindromicSubseqNoTriple.w36 ∧ s.reverse = s ∧ s.length = 26"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromicSubseqNoTriple.NoThreeConsec"
+        ],
+        "name": "PalindromicSubseqNoTriple.not_noThreeConsec_0111",
+        "statement": "¬PalindromicSubseqNoTriple.NoThreeConsec [false, true, true, true]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromicSubseqNoTriple.w36"
+        ],
+        "name": "PalindromicSubseqNoTriple.two_thirds_bound_w36",
+        "statement": "∃ (s : List Bool), s.Sublist PalindromicSubseqNoTriple.w36 ∧ s.reverse = s ∧ 2 / 3 * (↑PalindromicSubseqNoTriple.w36.length - 2) ≤ ↑s.length"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromicSubseqNoTriple.NoThreeConsec"
+        ],
+        "name": "PalindromicSubseqNoTriple.not_noThreeConsec_000",
+        "statement": "¬PalindromicSubseqNoTriple.NoThreeConsec [false, false, false]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromicSubseqNoTriple.w36"
+        ],
+        "name": "PalindromicSubseqNoTriple.conjecture_threshold_w36",
+        "statement": "3 / 4 * (↑PalindromicSubseqNoTriple.w36.length - 2) = 51 / 2"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromicSubseqNoTriple.NoThreeConsec"
+        ],
+        "name": "PalindromicSubseqNoTriple.noThreeConsec_110100",
+        "statement": "PalindromicSubseqNoTriple.NoThreeConsec [true, true, false, true, false, false]"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromicSubseqNoTriple.NoThreeConsec"
+        ],
+        "name": "PalindromicSubseqNoTriple.noThreeConsec_nil",
+        "statement": "PalindromicSubseqNoTriple.NoThreeConsec []"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromicSubseqNoTriple.w36"
+        ],
+        "name": "PalindromicSubseqNoTriple.w36_prefix",
+        "statement": "List.take 6 PalindromicSubseqNoTriple.w36 = [true, true, false, true, true, false]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromicSubseqNoTriple.NoThreeConsec",
+          "PalindromicSubseqNoTriple.w36"
+        ],
+        "name": "PalindromicSubseqNoTriple.noThreeConsec_w36",
+        "statement": "PalindromicSubseqNoTriple.NoThreeConsec PalindromicSubseqNoTriple.w36"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromicSubseqNoTriple.w36"
+        ],
+        "name": "PalindromicSubseqNoTriple.w36_length",
+        "statement": "PalindromicSubseqNoTriple.w36.length = 36"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "PalindromicSubseqNoTriple.conjecture_threshold_w36",
+        "PalindromicSubseqNoTriple.noThreeConsec_110100",
+        "PalindromicSubseqNoTriple.noThreeConsec_nil",
+        "PalindromicSubseqNoTriple.noThreeConsec_w36",
+        "PalindromicSubseqNoTriple.two_thirds_bound_w36",
+        "PalindromicSubseqNoTriple.w36_length",
+        "PalindromicSubseqNoTriple.w36_prefix"
+      ],
+      "negative": [
+        "PalindromicSubseqNoTriple.not_exists_palindromic_sublist_w36_26",
+        "PalindromicSubseqNoTriple.not_noThreeConsec_000",
+        "PalindromicSubseqNoTriple.not_noThreeConsec_0111"
+      ]
+    }
+  }
+}

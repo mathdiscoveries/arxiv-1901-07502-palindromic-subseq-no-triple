@@ -1,0 +1,78 @@
+{
+  "definitions": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℚ"
+      ],
+      "kind": "def",
+      "name": "PalindromicSubseqNoTriple.Conjecture",
+      "type": "Prop",
+      "value": "∀ (w : List Bool),\n  PalindromicSubseqNoTriple.NoThreeConsec w →\n    ∃ (s : List Bool), s.Sublist w ∧ s.reverse = s ∧ 3 / 4 * (↑w.length - 2) ≤ ↑s.length",
+      "value_typed": "∀ (w : List Bool),\n  PalindromicSubseqNoTriple.NoThreeConsec w →\n    ∃ (s : List Bool), s.Sublist w ∧ s.reverse = s ∧ 3 / 4 * ((↑w.length : ℚ) - 2) ≤ (↑s.length : ℚ)"
+    },
+    {
+      "equations": [
+        {
+          "name": "PalindromicSubseqNoTriple.NoThreeConsec.eq_1",
+          "statement": "∀ (a b c : Bool) (rest : List Bool), PalindromicSubseqNoTriple.NoThreeConsec (a :: b :: c :: rest) = (¬(a = b ∧ b = c) ∧ PalindromicSubseqNoTriple.NoThreeConsec (b :: c :: rest))"
+        },
+        {
+          "name": "PalindromicSubseqNoTriple.NoThreeConsec.eq_2",
+          "statement": "∀ (x : List Bool), (∀ (a b c : Bool) (rest : List Bool), x = a :: b :: c :: rest → False) → PalindromicSubseqNoTriple.NoThreeConsec x = True"
+        }
+      ],
+      "kind": "def",
+      "name": "PalindromicSubseqNoTriple.NoThreeConsec",
+      "type": "List Bool → Prop",
+      "value": "fun (x : List Bool) => List.brecOn x PalindromicSubseqNoTriple.NoThreeConsec._f"
+    },
+    {
+      "kind": "def",
+      "name": "PalindromicSubseqNoTriple.w36",
+      "type": "List Bool",
+      "value": "(List.replicate 5 [true, true, false]).flatten ++ [true, false, false] ++ [true, true, false] ++\n  (List.replicate 5 [true, false, false]).flatten"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "PalindromicSubseqNoTriple.Conjecture",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "PalindromicSubseqNoTriple.not_conjecture_nat",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "PalindromicSubseqNoTriple.exists_palindromic_sublist_w36",
+      "statement": "∃ (s : List Bool), s.Sublist PalindromicSubseqNoTriple.w36 ∧ s.reverse = s ∧ s.length = 25",
+      "statement_sha256": "79e6198a17fc7839cae02ec11fbc56a98eb373b7a12e9ae3e7a9405f3e3b6728"
+    },
+    {
+      "name": "PalindromicSubseqNoTriple.not_conjecture",
+      "statement": "¬PalindromicSubseqNoTriple.Conjecture",
+      "statement_sha256": "e6869508ae729d859fd94892dd724ef09cf23674a07707d108b19b632028d677"
+    },
+    {
+      "name": "PalindromicSubseqNoTriple.not_conjecture_nat",
+      "statement": "¬∀ (w : List Bool), 2 ≤ w.length → PalindromicSubseqNoTriple.NoThreeConsec w → ∃ (s : List Bool), s.Sublist w ∧ s.reverse = s ∧ 3 * (w.length - 2) ≤ 4 * s.length",
+      "statement_sha256": "abc5e69393232ad1214dd47ec7f7095148f4a483c7fbe65f1fad9bfd0fc16440"
+    },
+    {
+      "name": "PalindromicSubseqNoTriple.w36_counterexample",
+      "statement": "PalindromicSubseqNoTriple.w36.length = 36 ∧ PalindromicSubseqNoTriple.NoThreeConsec PalindromicSubseqNoTriple.w36 ∧ ∀ (s : List Bool), s.Sublist PalindromicSubseqNoTriple.w36 → s.reverse = s → s.length ≤ 25",
+      "statement_sha256": "345c3c7b684f55efd1bcb940456e10266685e6938c485a977e54ffc2d3f18bbe"
+    }
+  ]
+}
