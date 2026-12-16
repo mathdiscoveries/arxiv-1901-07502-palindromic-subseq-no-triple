@@ -54,7 +54,7 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "PalindromicSubseqNoTriple/Sanity.lean",
   "source_files": 7,
-  "sources_sha256": "9149e2f551f51a50b19c9468bed8985670d6f57fb64311860620a4d37305c3c3",
+  "sources_sha256": "4ffa19398963f26eae5be6a9e08e34df6f14594cb88cc68c730a13308210f591",
   "per_file_sha256": {
     "PalindromicSubseqNoTriple.lean": "c564312297aa2920764a6e01bcf00c79a23fc9a3125f53119f3d92ca52e780d8",
     "PalindromicSubseqNoTriple/Bound.lean": "5d9436dbc8f3b51b3c52632fe77c10942e25d12c17c7876d632d75108392b1c8",
@@ -62,10 +62,10 @@
     "PalindromicSubseqNoTriple/LcsCert.lean": "42427674b352ddfebc2b57d8a6c7a48807b108fc5d08aa20de00921ae83c2817",
     "PalindromicSubseqNoTriple/Main.lean": "d7a70b4465f77a37576ed4448e4a8a73b0e8f5be9d4f5c25cd20850592eeb975",
     "PalindromicSubseqNoTriple/Sanity.lean": "90c45b645b2775f0c4f001a2edad4ebf48d3508e191207523bbef6a5520b4a6a",
-    "PalindromicSubseqNoTriple/Verify.lean": "6021972b42bcbc77e7d842c9ed6972772161bf1437d1935490f0654ebe63a47f"
+    "PalindromicSubseqNoTriple/Verify.lean": "e11007148c6a07cd06589affe3e7f1de4fc459a8e1cf9264b9d9ae6e5673ff10"
   },
   "inputs_sha256": {
-    "PalindromicSubseqNoTriple/Verify.lean": "6021972b42bcbc77e7d842c9ed6972772161bf1437d1935490f0654ebe63a47f",
+    "PalindromicSubseqNoTriple/Verify.lean": "e11007148c6a07cd06589affe3e7f1de4fc459a8e1cf9264b9d9ae6e5673ff10",
     "PalindromicSubseqNoTriple.lean": "c564312297aa2920764a6e01bcf00c79a23fc9a3125f53119f3d92ca52e780d8",
     "PalindromicSubseqNoTriple/Bound.lean": "5d9436dbc8f3b51b3c52632fe77c10942e25d12c17c7876d632d75108392b1c8",
     "PalindromicSubseqNoTriple/Defs.lean": "f7bf5b15bf151dbf1c541d858dcf929c5c69dd058a1588c14a71e93ae2a8d05d",

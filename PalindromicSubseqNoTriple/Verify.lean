@@ -10,10 +10,11 @@ public import PalindromicSubseqNoTriple
 /-!
 # PalindromicSubseqNoTriple Verification Entrypoint
 
-Prints the axiom footprint of every public theorem in the import closure of
-`PalindromicSubseqNoTriple`, in module dependency order. Each footprint must lie
-within `{propext, Classical.choice, Quot.sound}`; no `sorryAx`, no
-`native_decide` and no new axioms are permitted.
+Reports the axiom footprints of the 4 compared theorems and 6 supporting lemmas
+explicitly listed below in `PalindromicSubseqNoTriple`, in module dependency
+order (excluding equation lemmas generated for `NoThreeConsec` and the separate
+`Sanity` checks). Each footprint must lie within `{propext, Classical.choice,
+Quot.sound}`; no `sorryAx`, no `native_decide` and no new axioms are permitted.
 
 Generated and checked by AI systems.
 -/

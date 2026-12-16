@@ -3,18 +3,35 @@
   "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
   "files": [
     {
+      "path": "PalindromicSubseqNoTriple/Verify.lean",
+      "source_sha256": "e11007148c6a07cd06589affe3e7f1de4fc459a8e1cf9264b9d9ae6e5673ff10",
+      "source_lines": 31,
+      "reader_sha256": "e11007148c6a07cd06589affe3e7f1de4fc459a8e1cf9264b9d9ae6e5673ff10",
+      "reader_lines": 31,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "6021972b42bcbc77e7d842c9ed6972772161bf1437d1935490f0654ebe63a47f",
+      "dossier_code_sha256": "be9ae389daef927ed538f81824dfd5ed428ce805f2e38a3b0a38eaf21e7f5907",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
       "path": "PalindromicSubseqNoTriple/fidelity.json",
       "source_sha256": "052b90d47418e394c707914b3aa23bfbe8fa690e87626f190e12e508eb0e491a",
       "source_lines": 112,
-      "reader_sha256": "fde1462fdf0dab129a11ff340feb0b63565b0cd79c67d5e71d2423e6ccc8cb86",
-      "reader_lines": 65,
-      "summary": "standalone reader metadata export"
+      "reader_sha256": "48a448e0471f579e9679bf2f84a43c976fddca5b3f82ca693f76c4aaf3c700bc",
+      "reader_lines": 66,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "PalindromicSubseqNoTriple/receipt.json",
-      "source_sha256": "7f655377f6c4ed5ac60af57fa60487fccc1533bc02ecb351ae57172f832922c0",
-      "source_lines": 640,
-      "reader_sha256": "83cd4be3726998294d16385d4ea685237d424f5d86ee9acba7bc280ea947fcf0",
+      "source_sha256": "f0c5a06925c2475ccda67bf2eafcf114af201283a95d853b5b69a5f1cd688a72",
+      "source_lines": 650,
+      "reader_sha256": "6e697e59bbffb1df31e5acafd6fff32939e4f734aab389f02f919041960bffcc",
       "reader_lines": 535,
       "summary": "standalone reader metadata export"
     },

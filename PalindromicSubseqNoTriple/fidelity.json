@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "PalindromicSubseqNoTriple",
   "spec_module": "Challenge",
-  "sources_sha256": "9149e2f551f51a50b19c9468bed8985670d6f57fb64311860620a4d37305c3c3",
+  "sources_sha256": "4ffa19398963f26eae5be6a9e08e34df6f14594cb88cc68c730a13308210f591",
   "verdict": "PASS",
   "blocking_reds": 0,
   "discipline": "pure-math",
@@ -61,5 +61,6 @@
       "kind": "nat_truncating_sub",
       "justification": "The premise 2 ≤ w.length guards the subtraction inside the negated universal. At 2 the difference is zero, and above 2 it is positive. Casting this difference to ℚ and clearing the positive denominator 4 is reversible on the entire guarded domain."
     }
-  ]
+  ],
+  "shipped_source_files": 7
 }
