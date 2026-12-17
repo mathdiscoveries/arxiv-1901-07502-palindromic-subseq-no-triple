@@ -30,9 +30,9 @@ sources:
   - title: "A 36-letter counterexample to a palindromic-subsequence conjecture of Müllner and Ryzhikov"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/arxiv-1901-07502-palindromic-subseq-no-triple"
+    id: "https://doi.org/10.5281/zenodo.25324743"
     type: paper
-    location: "https://mathdiscoveries.org/results/arxiv-1901-07502-palindromic-subseq-no-triple"
+    location: "https://doi.org/10.5281/zenodo.25324743"
     relationship: formalizes
     author_endorsement: participated
     note: >-
@@ -40,6 +40,7 @@ sources:
       All 4 compared theorems (3 main results and 1 equivalent corollary) are proved in Lean (4 of 4).
       AI systems generated and checked this formalization. No human
       mathematician has yet refereed the proof.
+      Companion page: https://mathdiscoveries.org/results/arxiv-1901-07502-palindromic-subseq-no-triple.
   - title: "Palindromic Subsequences in Finite Words"
     authors:
       - "Clemens Müllner"
