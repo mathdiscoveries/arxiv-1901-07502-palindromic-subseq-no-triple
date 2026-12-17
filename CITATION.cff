@@ -8,4 +8,5 @@ authors:
     orcid: "https://orcid.org/0000-0001-6221-9014"
 license: "Apache-2.0"
 url: "https://mathdiscoveries.org/results/arxiv-1901-07502-palindromic-subseq-no-triple"
+repository-code: "https://github.com/mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple"
 abstract: "Standalone pure-kernel Lean 4 + Mathlib formalization refuting Conjecture 15 of Müllner and Ryzhikov (arXiv:1901.07502v1; also in LATA 2019): the 36-letter binary word w36 = (110)^5 (100) (110) (100)^5 has no three consecutive equal letters and longest palindromic subsequence length exactly 25 < (3/4)(36 - 2) = 25.5. All 4 compared theorems in Solution.lean and the PalindromicSubseqNoTriple library are proved with zero sorry, zero native_decide, and standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
