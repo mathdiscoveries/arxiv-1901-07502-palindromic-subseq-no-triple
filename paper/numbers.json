@@ -1,0 +1,448 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "w36_no_triple",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "w36_antipalindromic",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "w36_balanced",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "w36_box_matches_lps",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "w36_lps_equals_lcs",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bellman_row_count_expected",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bellman_col_count_expected",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bellman_match_count_expected",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bellman_total_expected",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lps25_is_pal",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lps25_is_subseq",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lps25_len_matches_lps",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lps25_greedy_complete",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "deleted_count_matches",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "w36_refutes_bound",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "w36_meets_two_thirds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "max_cut_lcs_eq_12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "max_even_pal_eq_24",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "max_odd_pal_eq_25",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t13_greedy_stops_at_11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t13_last_pos_exhausts",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t14_count_bound_12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "t16_count_bound_12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mid_count_ceil_28",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "block_count_12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "wm_all_20_match_formula",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "cut_profile_table": "$13$ & $(9,4)$ & $(9,14)$ & $12$ & Greedy scan of $L_{13}$ exhausts $R_{13}^R$ \\\\\n$14$ & $(10,4)$ & $(8,14)$ & $12$ & Letter counts: $\\min(10,8)+\\min(4,14)=12$ \\\\\n$15$ & $(10,5)$ & $(8,13)$ & $12$ & Last-letter clash ($0$ vs.\\ $1$) \\\\\n$16$ & $(11,5)$ & $(7,13)$ & $12$ & Letter counts: $\\min(11,7)+\\min(5,13)=12$ \\\\\n$17$ & $(11,6)$ & $(7,12)$ & $12$ & Adjacent $11$ vs.\\ single $1$ before final $0$ \\\\\n$18$ & $(11,7)$ & $(7,11)$ & $11$ & Ending-letter prefix bound ($5+7=12$) \\\\",
+    "wm_obs_table": "$1$ & $36$ & $25$ & $25.5$ & $0.5$ \\\\\n$2$ & $66$ & $47$ & $48.0$ & $1.0$ \\\\\n$3$ & $96$ & $69$ & $70.5$ & $1.5$ \\\\\n$4$ & $126$ & $91$ & $93.0$ & $2.0$ \\\\\n$5$ & $156$ & $113$ & $115.5$ & $2.5$ \\\\\n$10$ & $306$ & $223$ & $228.0$ & $5.0$ \\\\\n$15$ & $456$ & $333$ & $340.5$ & $7.5$ \\\\\n$20$ & $606$ & $443$ & $453.0$ & $10.0$ \\\\"
+  },
+  "values": {
+    "lps25_deleted_pos": {
+      "auxiliary": false,
+      "key": "lps25_deleted_pos",
+      "note": "1-based positions deleted from w36 to obtain lps25",
+      "ratio": null,
+      "raw": "1, 2, 4, 5, 8, 10, 11, 14, 20, 22, 30",
+      "tex": "1, 2, 4, 5, 8, 10, 11, 14, 20, 22, 30",
+      "word": null
+    },
+    "lps25_kept_pos": {
+      "auxiliary": false,
+      "key": "lps25_kept_pos",
+      "note": "1-based positions retained in w36 to form lps25",
+      "ratio": null,
+      "raw": "3, 6, 7, 9, 12, 13, 15, 16, 17, 18, 19, 21, 23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 34, 35, 36",
+      "tex": "3, 6, 7, 9, 12, 13, 15, 16, 17, 18, 19, 21, 23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 34, 35, 36",
+      "word": null
+    },
+    "t13_greedy_pos": {
+      "auxiliary": false,
+      "key": "t13_greedy_pos",
+      "note": "1-based greedy match positions of L_13 in R_13^R",
+      "ratio": null,
+      "raw": "3, 6, 7, 9, 12, 13, 15, 17, 19, 21, 23",
+      "tex": "3, 6, 7, 9, 12, 13, 15, 17, 19, 21, 23",
+      "word": null
+    },
+    "w20_gap": {
+      "auxiliary": false,
+      "key": "w20_gap",
+      "note": "Deficit at m=20",
+      "ratio": null,
+      "raw": "10.0",
+      "tex": "10.0",
+      "word": null
+    },
+    "w20_len": {
+      "auxiliary": false,
+      "key": "w20_len",
+      "note": "Length of W_20",
+      "ratio": null,
+      "raw": "606",
+      "tex": "606",
+      "word": "six hundred six"
+    },
+    "w20_lps": {
+      "auxiliary": false,
+      "key": "w20_lps",
+      "note": "Observed LPS of W_20",
+      "ratio": null,
+      "raw": "443",
+      "tex": "443",
+      "word": "four hundred forty-three"
+    },
+    "w20_threshold": {
+      "auxiliary": false,
+      "key": "w20_threshold",
+      "note": "Conjecture threshold (3/4)(|W_20|-2)",
+      "ratio": null,
+      "raw": "453.0",
+      "tex": "453.0",
+      "word": null
+    },
+    "w36_bellman_total": {
+      "auxiliary": false,
+      "key": "w36_bellman_total",
+      "note": "Total Bellman inequalities verified on cxTbl",
+      "ratio": null,
+      "raw": "3312",
+      "tex": "3312",
+      "word": "three thousand three hundred twelve"
+    },
+    "w36_block_count": {
+      "auxiliary": false,
+      "key": "w36_block_count",
+      "note": "Number of 3-letter blocks in w36",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "w36_cleared_lhs": {
+      "auxiliary": false,
+      "key": "w36_cleared_lhs",
+      "note": "4 * LPS(w36) = 100",
+      "ratio": null,
+      "raw": "100",
+      "tex": "100",
+      "word": "one hundred"
+    },
+    "w36_cleared_rhs": {
+      "auxiliary": false,
+      "key": "w36_cleared_rhs",
+      "note": "3 * (36 - 2) = 102",
+      "ratio": null,
+      "raw": "102",
+      "tex": "102",
+      "word": "one hundred two"
+    },
+    "w36_deleted_count": {
+      "auxiliary": false,
+      "key": "w36_deleted_count",
+      "note": "Letters deleted from w36 to form lps25",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "w36_gap_dec": {
+      "auxiliary": false,
+      "key": "w36_gap_dec",
+      "note": "Deficit (3/4)(36-2) - 25 = 0.5",
+      "ratio": null,
+      "raw": "0.5",
+      "tex": "0.5",
+      "word": null
+    },
+    "w36_h1_checks": {
+      "auxiliary": false,
+      "key": "w36_h1_checks",
+      "note": "Row monotonicity checks on cxTbl",
+      "ratio": null,
+      "raw": "1332",
+      "tex": "1332",
+      "word": "one thousand three hundred thirty-two"
+    },
+    "w36_h2_checks": {
+      "auxiliary": false,
+      "key": "w36_h2_checks",
+      "note": "Column monotonicity checks on cxTbl",
+      "ratio": null,
+      "raw": "1332",
+      "tex": "1332",
+      "word": "one thousand three hundred thirty-two"
+    },
+    "w36_h3_checks": {
+      "auxiliary": false,
+      "key": "w36_h3_checks",
+      "note": "Matching-letter Bellman checks on cxTbl",
+      "ratio": null,
+      "raw": "648",
+      "tex": "648",
+      "word": "six hundred forty-eight"
+    },
+    "w36_lcs_rev": {
+      "auxiliary": false,
+      "key": "w36_lcs_rev",
+      "note": "Exact LCS(w36, w36^R)",
+      "ratio": null,
+      "raw": "25",
+      "tex": "25",
+      "word": "twenty-five"
+    },
+    "w36_len": {
+      "auxiliary": false,
+      "key": "w36_len",
+      "note": "Length of counterexample word w36",
+      "ratio": null,
+      "raw": "36",
+      "tex": "36",
+      "word": "thirty-six"
+    },
+    "w36_lps": {
+      "auxiliary": false,
+      "key": "w36_lps",
+      "note": "Exact longest palindromic subsequence length of w36",
+      "ratio": null,
+      "raw": "25",
+      "tex": "25",
+      "word": "twenty-five"
+    },
+    "w36_max_cut_lcs": {
+      "auxiliary": false,
+      "key": "w36_max_cut_lcs",
+      "note": "Maximum half-LCS across cuts t=0..18",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "w36_max_even_pal": {
+      "auxiliary": false,
+      "key": "w36_max_even_pal",
+      "note": "Longest even palindromic subsequence of w36",
+      "ratio": null,
+      "raw": "24",
+      "tex": "24",
+      "word": "twenty-four"
+    },
+    "w36_max_odd_pal": {
+      "auxiliary": false,
+      "key": "w36_max_odd_pal",
+      "note": "Longest odd palindromic subsequence of w36",
+      "ratio": null,
+      "raw": "25",
+      "tex": "25",
+      "word": "twenty-five"
+    },
+    "w36_mid_count_ceil": {
+      "auxiliary": false,
+      "key": "w36_mid_count_ceil",
+      "note": "Letter-count ceiling 28 at midpoint t=18",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "w36_mid_cut": {
+      "auxiliary": false,
+      "key": "w36_mid_cut",
+      "note": "Midpoint cut index 18 of w36",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "w36_ones": {
+      "auxiliary": false,
+      "key": "w36_ones",
+      "note": "Number of 1s in w36",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "w36_t13_matched": {
+      "auxiliary": false,
+      "key": "w36_t13_matched",
+      "note": "Letters matched greedily before exhausting R_13^R",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "w36_t13_right_len": {
+      "auxiliary": false,
+      "key": "w36_t13_right_len",
+      "note": "Length of R_13^R",
+      "ratio": null,
+      "raw": "23",
+      "tex": "23",
+      "word": "twenty-three"
+    },
+    "w36_table_dim": {
+      "auxiliary": false,
+      "key": "w36_table_dim",
+      "note": "Dimension 37 of suffix LCS table",
+      "ratio": null,
+      "raw": "37",
+      "tex": "37",
+      "word": "thirty-seven"
+    },
+    "w36_table_entries": {
+      "auxiliary": false,
+      "key": "w36_table_entries",
+      "note": "Total entries 1369 of suffix LCS table",
+      "ratio": null,
+      "raw": "1369",
+      "tex": "1369",
+      "word": "one thousand three hundred sixty-nine"
+    },
+    "w36_threshold_dec": {
+      "auxiliary": false,
+      "key": "w36_threshold_dec",
+      "note": "Conjecture threshold (3/4)(36-2)",
+      "ratio": null,
+      "raw": "25.5",
+      "tex": "25.5",
+      "word": null
+    },
+    "w36_threshold_num": {
+      "auxiliary": false,
+      "key": "w36_threshold_num",
+      "note": "Numerator of 51/2",
+      "ratio": null,
+      "raw": "51",
+      "tex": "51",
+      "word": "fifty-one"
+    },
+    "w36_two_thirds_num": {
+      "auxiliary": false,
+      "key": "w36_two_thirds_num",
+      "note": "Numerator of 68/3",
+      "ratio": null,
+      "raw": "68",
+      "tex": "68",
+      "word": "sixty-eight"
+    },
+    "w36_zeros": {
+      "auxiliary": false,
+      "key": "w36_zeros",
+      "note": "Number of 0s in w36",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "wm_checked_max": {
+      "auxiliary": false,
+      "key": "wm_checked_max",
+      "note": "Maximum m checked by computer for W_m",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    }
+  }
+}
