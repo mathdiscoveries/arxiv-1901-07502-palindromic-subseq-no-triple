@@ -13,8 +13,8 @@ project:
     25, below (3/4)(36 - 2) = 25.5. The upper bound 25 is checked in the
     kernel through a longest-common-subsequence table for w36 and its
     reversal; an explicit palindromic subsequence of length 25 shows it is
-    attained. All 4 compared theorems have zero sorry, zero native_decide,
-    and standard axioms only.
+    attained. The proved library and solution, with all 4 compared theorems,
+    have zero sorry, zero native_decide, and standard axioms only.
     https://mathdiscoveries.org/results/arxiv-1901-07502-palindromic-subseq-no-triple
   authors:
     - "Tyler B. Hughes"
@@ -54,7 +54,7 @@ sources:
       Poses the refuted statement as Conjecture 15 (Section 4, Linear Words;
       source TeX read) and proves the lower bound (2/3)(n - 2) as
       Proposition 14, which is not stated in this package. The paper reports
-      a computer check of the conjecture up to n = 30. Published in Language
+      a check of the conjecture up to n = 30. Published in Language
       and Automata Theory and Applications (LATA 2019), LNCS 11417,
       pp. 460-468, doi:10.1007/978-3-030-13435-8_34, Zbl 1425.68334. That
       proceedings version is paywalled and was not read, so its numbering of
@@ -107,6 +107,35 @@ sources:
       Molina Lovett that contains eight consecutive 1s. It concerns circular
       words and does not address the linear no-three-consecutive statement
       refuted here. Cited for context only; not stated in Lean.
+  - title: "Counting scattered palindromes in a finite word"
+    authors:
+      - "Kalpana Mahalingam"
+      - "Palak Pandoh"
+    id: "arXiv:2108.02729"
+    type: paper
+    location: "https://arxiv.org/abs/2108.02729"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "On longest palindromic subwords of finite binary words"
+    authors:
+      - "Jan Petr"
+      - "Jan Soukup"
+    id: "doi:10.1016/j.disc.2021.112493"
+    type: paper
+    location: "https://doi.org/10.1016/j.disc.2021.112493"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Combinatorial search problems"
+    authors:
+      - "Dániel Antal Lenger"
+    id: "doi:10.15476/elte.2023.217"
+    type: paper
+    location: "https://doi.org/10.15476/elte.2023.217"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 
