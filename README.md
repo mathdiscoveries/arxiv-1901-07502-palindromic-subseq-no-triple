@@ -1,4 +1,4 @@
-# A 36-letter counterexample to a palindromic-subsequence conjecture of Müllner and Ryzhikov
+# Disproof of the (3/4)(n - 2) palindromic-subsequence bound for binary words without 000 or 111
 
 Lean 4 + Mathlib formalization packaged for the Palomar Registry.
 

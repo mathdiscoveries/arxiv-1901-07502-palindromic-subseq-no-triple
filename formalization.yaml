@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "A 36-letter counterexample to a palindromic-subsequence conjecture of Müllner and Ryzhikov"
+  name: "Disproof of the (3/4)(n - 2) palindromic-subsequence bound for binary words without 000 or 111"
   description: >-
     Lean 4 + Mathlib formalization refuting Conjecture 15 of Müllner and
     Ryzhikov (arXiv:1901.07502v1; also in LATA 2019), which states that every
@@ -27,7 +27,7 @@ classification:
   msc2020: ["68R15", "05A05"]
 
 sources:
-  - title: "A 36-letter counterexample to a palindromic-subsequence conjecture of Müllner and Ryzhikov"
+  - title: "Disproof of the (3/4)(n - 2) palindromic-subsequence bound for binary words without 000 or 111"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25324743"
